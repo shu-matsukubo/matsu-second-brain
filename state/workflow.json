@@ -28,6 +28,7 @@
     "report/restore-design-constraints-principle-provenance.md": "df5e8a4775f5963ea37859cbd7b09243886d88539be0792ff34d503f3595e53c",
     "report/restore-temporary-fix-principle-provenance.md": "09fbf19dc49450b7961c8e04a972b798c712a7bfdc8da45f0642aaf7c802d225",
     "report/restore-performance-principle-provenance.md": "e2eb5069164862eb71f7e30a86d784027076299cb97efddc4bc2432702bf655f",
-    "report/restore-parallelism-principle-provenance.md": "e6ee88123631682318d20f5e21b91f28fc3ae400ecec242eae1a45ece506e7e5"
+    "report/restore-parallelism-principle-provenance.md": "e6ee88123631682318d20f5e21b91f28fc3ae400ecec242eae1a45ece506e7e5",
+    "report/restore-grep-selection-principle-provenance.md": "8c8b21fed5e844be232b9aaf7c5d0c86edc386fb20683ccdf5e9fba6597288e5"
   }
 }
