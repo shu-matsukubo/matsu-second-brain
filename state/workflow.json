@@ -48,6 +48,7 @@
     "report/restore-upstream-risk-principle-provenance.md": "3501cb4ffe6d374cd02aa02d2063e8fb9b707f44779ce86f79cad42fc8d41c4e",
     "report/restore-workflow-generalization-principle-provenance.md": "d7bba47aa49c239c67594e86545168e692d23bf1d3d8c5632ebf6faf4a407d4b",
     "report/restore-scheduled-processing-principle-provenance.md": "9f202a7a8852751f6f6e8bd15f14e1b190195474fe03460ca583d372ce7aa054",
-    "report/restore-tool-adoption-principle-provenance.md": "8c1c2659bf04cabb11712972f0f89ea7877cfc4c0c310872b4946f95e103ac0c"
+    "report/restore-tool-adoption-principle-provenance.md": "8c1c2659bf04cabb11712972f0f89ea7877cfc4c0c310872b4946f95e103ac0c",
+    "report/restore-specification-dialogue-principle-provenance.md": "b35092981d3a7a659c9a0bf12c163db707bc3e5b2f02a73a4db16d277888cd46"
   }
 }
