@@ -39,6 +39,7 @@
     "report/restore-chat-state-principle-provenance.md": "0110fa39ed9d6f677719e60b910d82cbe93ff641e8443a2b118b22bfa74f486c",
     "report/restore-core-client-principle-provenance.md": "d1bc6689f33da3743f19df3c43744580fdaea5da58b3874da0b26529a522f84a",
     "report/restore-state-storage-principle-provenance.md": "9cdf8e95badee14c859b3b9bf1f1874ca154c8ed800b5db90bfd4b6aec4bf8bc",
-    "report/restore-review-failure-modes-principle-provenance.md": "82a59c4742a17c61983b31ada55e6cba95e99818fec01b9799fe12347ee06721"
+    "report/restore-review-failure-modes-principle-provenance.md": "82a59c4742a17c61983b31ada55e6cba95e99818fec01b9799fe12347ee06721",
+    "report/restore-review-integration-principle-provenance.md": "7c0b2ea207eb7703228775cfb2f11421a2bfba351a30f553dda9bbbf1d71af08"
   }
 }
