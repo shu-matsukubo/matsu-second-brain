@@ -1,0 +1,21 @@
+---
+id: restore-design-enforcement-principle-provenance
+fingerprint: knowledge:k-d24184b6e646329f:restore-legacy-source-provenance
+origin: ai
+kind: knowledge
+status: pending
+created: 2026-11-23
+updated: 2026-11-23
+request: knowledge/principles/development-process/k-d24184b6e646329f.md（設計原則は将来の変更で検証可能にする）はevidence/history/sourcesが空で、本文末尾にも判断の由来がない。knowledge-policy/policy.md「根拠、出典、関連リンク」に沿い、処理済み旧入力
+  daily/2026/09/06-232916.md、成立時の記録
+  report/archive/reports/daily/2026/10-12.md、report/archive/migration-map.jsonを再確認し、この一件へ保存文・登録日時・成立と移行の経緯を追記する改善を検討する。現在の判断内容・ID・title・分類/topic・既存の関連リンク・支持反対0/0・history_status
+  unknownを保ち、変更前本文と出典を残す。登録日時を実発言時刻とみなさず、保存文を元会話の逐語原文と断定しない。AI評価・旧レポート・旧入力の再確認を新たな人間の支持として数えない。元会話探索、本人への手動補完依頼、旧daily再処理、Notion再登録は行わない。旧入力のガイド・変更時チェック・レビュー基準・契約テストの記述を今回の新しい実行指示や追加の品質ゲートへ読み替えず、現行の本人指示を優先する。実際の設計ガイド・テスト・レビュー手順やSkill・ワークフローの動作方針は変更しない。
+result: |-
+  2026-11-23 review-knowledgeで候補登録。Notion未処理ビューは実取得でresults空・has_more false。review-state changed true、fingerprint 3746b7886b609ef68fe21a4101354396e622717b6d40314794d7af838dae0693。全144件（fact22/principle87/idea35）のメタデータ・配置・安定ID・related/opposesと閾値到達を点検し、ID重複・配置不一致・参照先ID欠落・閾値到達はない。validateとindex:checkは成功。既知の主題一覧の評価を引き継ぎ、先行レビュー後のknowledge差分は完了済みの検証対象を上位へ移す原則一件だけであることを確認した。
+
+  現在本文と旧入力を読み、一度望ましい構造へ変更するだけでなく、重要な設計原則を設計ガイド・作成変更時のチェック・レビュー基準・可能なら契約テストとして残し、今後の変更で原則違反を検出できるようにする記述の対応を確認した。旧入力はprocessed、登録日時2026-09-06 23:29:16。2026-10-12の日次レポートは3c718feで同入力をprocessedにし、同題の原則、topic Index項目、品質ゲート原則との相互リンクを追加したと記録する。移行対応表は旧パス「knowledge/02-principles/開発プロセス/設計原則は将来の変更で検証可能にする.md」と現在IDを対応付ける。成立commitは旧レポートの記録として扱い、元会話原文・実発言時刻・会話IDを確認したとは扱わない。
+
+  確認時SHA-256: knowledge/principles/development-process/k-d24184b6e646329f.md=7320559f64c88a3194c5f4f6e4eec20f47ebd415d6648421ff06b8aef3504848; daily/2026/09/06-232916.md=5363a21ee866edd998bbf63850da2253e193dc3a5b17cab3d67f8c54764f3e94; report/archive/reports/daily/2026/10-12.md=6bb36cb574ebd7f666501f9479fdbbc8884dc6d09380170e34e806ee4843f869; report/archive/migration-map.json=9856582aa52190966cfa8bd8bdca142340409efeb07c5c1ec7b04fa06bcf7b16。構造化report45件と旧記録の言及を照合し、同じID/fingerprintの候補はなかった。過去の成立や主題評価は、この一件の由来追記を扱っていない。
+
+  影響はknowledge単体で判断の背景を追えないこと。後続の一件処理で確認済みの由来と制約を最小限追記する。今回は候補reportのみで、knowledge・daily・archive・Notion・index・policy・Skillは変更しない。形式だけの全件変更や分類降格は提案しない。不備のあるNotion入力は対応不要とし、補完待ちや本人への手動補完依頼を再開しない。Skill改善の追加提案は不要。
+---
