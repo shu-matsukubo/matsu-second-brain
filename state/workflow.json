@@ -54,6 +54,7 @@
     "report/restore-escalation-principle-provenance.md": "cf26f208073ae30b856e7cd2f556ff18d3941209b6542c374a12dacc313339b4",
     "report/restore-execution-environment-principle-provenance.md": "e185a961788559ec7cf115879079d07912660aff71fbf8b3ee2cd626cec8945b",
     "report/restore-threat-model-principle-provenance.md": "9d3b3fefc3c66b091ac02b4b909d9ee545aff500745c70ea8fdf1eab7d8f66c7",
-    "report/restore-quickfix-principle-provenance.md": "65f16af8a322c1293cd33fa2200a409c623e9b768a93aa1cec875bd107b26f9e"
+    "report/restore-quickfix-principle-provenance.md": "65f16af8a322c1293cd33fa2200a409c623e9b768a93aa1cec875bd107b26f9e",
+    "report/restore-keymap-principle-provenance.md": "c623d0cc7af67065d1a8785273af31c082d0657a1b8412240a049f9b05490a82"
   }
 }
