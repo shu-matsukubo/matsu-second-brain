@@ -3,7 +3,7 @@ id: restore-judgment-branch-testing-idea-provenance
 fingerprint: knowledge:k-68d79effd0909df6:restore-source-provenance
 origin: ai
 kind: knowledge
-status: pending
+status: completed
 created: 2026-12-13
 updated: 2026-12-13
 request: knowledge/ideas/development-process/k-68d79effd0909df6.md（AI判断とWorkflow分岐を分けてテストする案）は既存evidenceに旧入力への参照と支持背景を持つが、保存文・登録日時が本文末尾にない。knowledge-policy/policy.md「根拠、出典、関連リンク」に沿い、処理済み旧入力daily/2026/09/29-040611.mdとstate/applied-daily.jsonの対応エントリを再確認し、この一件へ保存文・登録日時・確認できる反映記録と不明範囲を最小限追記する改善を検討する。モデルの判断品質とWorkflowの分岐後の制御品質を分け、Escalation・差戻し・追加質問などでは判断結果を固定して制御動作を決定論的に確認する現在の案、ID/title/idea分類/topic/関連リンク一件/支持反対1/0/history_status
@@ -20,4 +20,6 @@ result: |-
   確認時SHA-256: knowledge/ideas/development-process/k-68d79effd0909df6.md=0822ede8c9a303693513cd46379af449369a8bca5f15e8c48aef3518e4199c05; daily/2026/09/29-040611.md=45f5e590b0d25028c89afa08faa7fa1d9ea4447f9c3022b59b0451ae2e08c673; state/applied-daily.json=5733ba4fbe6ad64e35550a7e5f6d4ccedb86fa6a8f441a44b76988bff7917561。構造化report66件とarchiveの関連言及を照合し、同じID/fingerprintの候補はない。既存反映台帳は保存文・日時の本文追記を記録するものではない。
 
   影響は本文から案の背景を確認できず、入力ファイルやメタデータ参照に依存すること。後続の一件処理で確認済みの保存文・日時と不明範囲を追記する。今回は候補reportのみを変更し、knowledge・daily・反映台帳・Notion・index・policy・Skillは変更しない。既存支持を再判定せず、実モデル評価やWorkflow実験・テスト方針変更の指示にも変えない。不備のあるNotion入力を対応不要とする方針を維持し、元会話探索・本人への手動補完依頼・補完待ちを再開しない。Skill改善の追加提案は不要。
+
+  2026-12-13 handle-knowledge-reportで現在の知識・旧入力・反映台帳を再照合し、候補記録の三つのSHA-256が不変であること、台帳のsource_digestが既存evidenceのinput_digestと一致することを確認した。旧入力の保存文と登録日時2026-09-29 04:06:11、確認できる反映対応と不明範囲を知識末尾へ追記した。モデルの判断品質とWorkflowの制御品質を分けて確認する現在の未確定案、ID/title/idea分類/topic/関連リンク一件/支持反対1/0/history_status knownを維持し、既存evidence/history/sourcesを保全して追記した。変更前本文全文をhistoryへ保全した。追加evidenceはAI由来・direction none・counted falseで、既存支持の再計算・追加計数・昇格は行っていない。登録日時を実発言時刻、保存文を元会話の逐語原文と断定せず、反映台帳は処理対応の確認に限定し、history_status knownを完全な履歴の証明としない。実モデル評価・Workflow実験・テスト設計やpolicy/Skill/Workflow動作方針の変更・元会話探索・本人への補完依頼・旧daily再処理・Notion再登録は行わず、不備入力を対応不要とする方針を維持した。内部リンク・metadata・index・完了台帳を検証して完了する。Skill改善の追加提案は不要。
 ---
