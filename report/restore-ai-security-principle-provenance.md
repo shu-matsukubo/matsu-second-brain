@@ -3,7 +3,7 @@ id: restore-ai-security-principle-provenance
 fingerprint: knowledge:k-c2677cc313efd69a:restore-legacy-source-provenance
 origin: ai
 kind: knowledge
-status: pending
+status: completed
 created: 2026-12-13
 updated: 2026-12-13
 request: knowledge/principles/development-process/k-c2677cc313efd69a.md（AIセキュリティは入力経路と実行権限をセットで考える）は既存evidenceに2026-10-01の旧入力への参照と支持背景、historyに2026-11-04の補足と変更前本文を持つが、保存文・登録日時・成立経緯が本文末尾にない。knowledge-policy/policy.md「根拠、出典、関連リンク」に沿い、処理済み旧入力daily/2026/09/01-070840.mdとdaily/2026/10/01-161832.md、成立を記録するreport/archive/reports/daily/2026/10-05.md、report/archive/migration-map.jsonを再確認し、この一件へ保存文・登録日時・成立と補足の経緯、不明範囲を最小限追記する改善を検討する。現在の入力経路と実行権限を組み合わせる判断、入力フィルタだけに依存しないこと、AIを直ちにRoot
@@ -22,4 +22,6 @@ result: |-
   確認時SHA-256: knowledge/principles/development-process/k-c2677cc313efd69a.md=d527ebb82eecb61a231895bb2c46ff3eb297c7443a38bec079cb668a6a210382; daily/2026/09/01-070840.md=846df030102382549977a4b423b7fa65c20e252937a2297bd267dbc7c9f97eb4; daily/2026/10/01-161832.md=2b16c2ec4ab3a7b26b5f51e4d52346647894c1bc4311a892f9e5c75b5e4b689b; report/archive/reports/daily/2026/10-05.md=67c4a1335f1b216c4937a638374adabdc3c092dd89bbf4ebfa910f9e8a7d58e3; report/archive/migration-map.json=9856582aa52190966cfa8bd8bdca142340409efeb07c5c1ec7b04fa06bcf7b16。構造化report63件とarchiveの関連言及を照合し、同じID/fingerprintの候補はない。過去の成立・関連リンクの評価は今回の保存文・日時の本文追記を扱っていない。
 
   影響は本文から判断の背景を確認できず、入力ファイルやメタデータ参照に依存すること。後続の一件処理で確認済みの由来と不明範囲を追記する。今回は候補reportのみを変更し、knowledge・daily・archive・Notion・index・policy・Skillは変更しない。既存支持・原則の意味を再判定しない。不備のあるNotion入力を対応不要とする方針を維持し、元会話探索や本人への手動補完依頼・補完待ちを再開しない。Skill改善の追加提案は不要。
+
+  2026-12-13 handle-knowledge-reportで現在の知識と四つの出典を再照合し、候補記録の五つのSHA-256が不変であることを確認した。旧入力二件の保存文と登録日時、旧レポートによる成立記録97e31bc、既存evidenceと2026-11-04の補足履歴、移行対応と不明範囲を知識末尾へ追記した。現在の判断基準と安全境界・事故分析の補足、ID/title/principle分類/topic/関連リンク三件/支持反対1/0/history_status unknownを維持し、既存evidence/history/sourcesとhistory内の旧本文・旧パスを保全して追記した。現在の変更前本文全文も新たなhistoryへ保全した。追加evidenceはAI由来・direction none・counted falseで、既存の人間由来支持を再計算・追加計数していない。登録日時を実発言時刻、保存文を元会話の逐語原文と断定せず、成立commitは旧レポートの記録に帰属させた。実際の事故原因を認定せず、現行仕様調査・権限や環境設定・Skill/Workflow動作方針の変更・元会話探索・本人への補完依頼・旧daily再処理・Notion再登録は行わず、不備入力を対応不要とする方針を維持した。内部リンク・metadata・index・完了台帳を検証して完了する。Skill改善の追加提案は不要。
 ---
