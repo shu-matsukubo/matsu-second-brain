@@ -3,7 +3,7 @@ id: restore-document-readership-idea-provenance
 fingerprint: knowledge:k-9b3a81a9daaf7d5a:restore-source-provenance
 origin: ai
 kind: knowledge
-status: pending
+status: completed
 created: 2026-12-13
 updated: 2026-12-13
 request: knowledge/ideas/development-process/k-9b3a81a9daaf7d5a.md（ドキュメントを読者と参照頻度で分ける案）は既存evidenceに旧入力二件への参照と支持背景、historyに2026-11-04の補足履歴を持つが、保存文・登録日時が本文末尾にない。knowledge-policy/policy.md「根拠、出典、関連リンク」に沿い、処理済み旧入力daily/2026/09/28-013303.mdとdaily/2026/10/05-011649.md、state/applied-daily.jsonの対応エントリを再確認し、この一件へ保存文・登録日時・確認できる反映記録と不明範囲を最小限追記する改善を検討する。読者と参照頻度で文書の入口を分ける案、README/AGENTS.md/docsの役割、必要情報へ到達する認知コスト、設計資料とAgentの実行知識およびreferences/assetsの用途、重複させず利用目的で配置する現在の内容、ID/title/idea分類/topic/related空/支持反対2/0/history_status
@@ -20,4 +20,6 @@ result: |-
   確認時SHA-256: knowledge/ideas/development-process/k-9b3a81a9daaf7d5a.md=c8aa7a696b8d80385e03aa62d9ba9c539147978be12ea79af4bde2c9d2fa4138; daily/2026/09/28-013303.md=9acaabb128ad1726b0bba4a19d7b74979f585816c3be42f7ec892482b86aad44; daily/2026/10/05-011649.md=350058746b0de1fbce7f6176e38a4574ba8275ba5abddbc7eea7302db6058cc2; state/applied-daily.json=5733ba4fbe6ad64e35550a7e5f6d4ccedb86fa6a8f441a44b76988bff7917561。構造化report65件とarchiveの関連言及を照合し、同じID/fingerprintの候補はない。既存反映台帳と補足履歴は保存文・日時の本文追記を記録するものではない。
 
   影響は本文から案の背景を確認できず、入力ファイルやメタデータ参照に依存すること。後続の一件処理で確認済みの保存文・日時と不明範囲を追記する。今回は候補reportのみを変更し、knowledge・daily・反映台帳・Notion・index・policy・Skillは変更しない。既存支持を再判定せず、未確定案を文書再配置・方針変更の指示に変えない。不備のあるNotion入力を対応不要とする方針を維持し、元会話探索・本人への手動補完依頼・補完待ちを再開しない。Skill改善の追加提案は不要。
+
+  2026-12-13 handle-knowledge-reportで現在の知識・旧入力二件・反映台帳を再照合し、候補記録の四つのSHA-256が不変であること、台帳の各source_digestが対応する既存evidenceのinput_digestと一致することを確認した。保存文と登録日時2026-09-28 01:33:03/2026-10-05 01:16:49、既存補足履歴、確認できる反映対応と不明範囲を知識末尾へ追記した。読者・参照頻度・利用目的と設計知識/Agent実行知識の現在の未確定案、ID/title/idea分類/topic/related空/支持反対2/0/history_status knownを維持し、既存evidence/history/sourcesを保全して追記した。変更前本文全文をhistoryへ保全し、空の関連リンク見出しや新たな関連リンクは追加していない。追加evidenceはAI由来・direction none・counted falseで、既存支持の再計算・追加計数・昇格は行っていない。登録日時を実発言時刻、保存文を元会話の逐語原文と断定せず、台帳は処理対応の確認に限定した。history_status knownは既存値として保持し、完全な履歴と断定していない。実際の文書・Skillの再配置/統合/削除、policy/Skill/Workflow動作方針変更、元会話探索・本人への補完依頼・旧daily再処理・Notion再登録は行わず、不備入力を対応不要とする方針を維持した。内部リンク・metadata・index・完了台帳を検証して完了する。Skill改善の追加提案は不要。
 ---
